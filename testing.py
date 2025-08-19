@@ -1,0 +1,1 @@
+print("Hello Dosto, Kya haal chaal ,kaise hai sab log?")
